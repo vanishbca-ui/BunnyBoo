@@ -1,0 +1,110 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday BunnyBoo 💖</title><link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins&display=swap" rel="stylesheet"><style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to right, #ffd1dc, #ffe6f0);
+    text-align: center;
+    overflow-x: hidden;
+}
+
+/* Floating Hearts */
+.heart {
+    position: fixed;
+    color: #ff4d6d;
+    animation: float 5s infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(100vh); opacity: 1; }
+    100% { transform: translateY(-10vh); opacity: 0; }
+}
+
+/* Title */
+h1 {
+    font-family: 'Pacifico', cursive;
+    font-size: 3rem;
+    color: #ff3366;
+    margin-top: 30px;
+}
+
+/* Section */
+.section {
+    padding: 40px 20px;
+}
+
+/* Image gallery */
+.gallery img {
+    width: 200px;
+    border-radius: 20px;
+    margin: 10px;
+    transition: transform 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.1);
+}
+
+/* Message Box */
+.message-box {
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    width: 80%;
+    margin: auto;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* Shinchan */
+.shinchan {
+    width: 150px;
+    margin-top: 20px;
+}
+
+/* Footer */
+footer {
+    margin-top: 40px;
+    color: #555;
+}
+</style></head><body><h1>Happy 21st Birthday BunnyBoo 🎂💖</h1><div class="section">
+    <h2>✨ My Favorite Moments ✨</h2>
+    <div class="gallery">
+        <img src="photo1.jpg">
+        <img src="photo2.jpg">
+        <img src="photo3.jpg">
+        <img src="photo4.jpg">
+        <img src="photo5.jpg">
+        <img src="photo6.jpg">
+        <img src="photo7.jpg">
+        <img src="photo8.jpg">
+        <img src="photo9.jpg">
+    </div>
+</div><div class="section">
+    <h2>💌 A Message From My Heart</h2>
+    <div class="message-box">
+        <!-- YAHAN TU APNI FEELINGS LIKH -->
+        <p>
+        Dear BunnyBoo, 💖  
+        I know mai tujhe bhot dukhi krta hu, phale apne beech jo bhi hua jiss vjh se apne beech baat bnd hui vo sb nhi hona chaiye tha i know, I AM SO HAPPY ki apn abb vps SATHME hai LOG kitni bhi nazar lga de kuch bonds hote hi h jo koi tood nhi skta, EVIL EYE OFF KASHISH, Hameshaaaa khushhh rehhh tuu mai hamesa tere sathhh huuuu💖
+        </p>
+    </div>
+</div><div class="section">
+    <h2>😄 For Your Love – Shinchan</h2>
+    <img src="shinchan.png" class="shinchan">
+</div><footer>
+    Made with ❤️ by someone who really cares for you
+</footer><script>
+// Floating hearts generator
+for (let i = 0; i < 20; i++) {
+    let heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "💖";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDuration = (Math.random() * 3 + 2) + "s";
+    document.body.appendChild(heart);
+}
+</script></body>
+</html>
